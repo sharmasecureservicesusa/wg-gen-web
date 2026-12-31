@@ -1,15 +1,6 @@
 name: Build multi-platform docker images via buildx
 
-on:
-  pull_request:
-    branches:
-      - master
-  push:
-    branches:
-      - master
-    tags:
-      - 'v*.*.*'
-
+on: workflow_dispatch
 jobs:
   docker:
     runs-on: ubuntu-latest
